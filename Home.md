@@ -11,3 +11,5 @@ Install apk on your device and run it.
 Enter your proxy address and port in fields *address* and *port*. Dest ports save as default. App will generate iptables command and you will see it in *command* filed. Press *Start* for start routing.
 
 When you finished press *Reset* button - it will resets iptables settings.
+
+If you *already* have nat routing, app will inserts nat data to address and port fields and indicates about it in icon and notification way.

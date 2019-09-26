@@ -13,3 +13,6 @@ Enter your proxy address and port in fields *address* and *port*. Dest ports sav
 When you finished press *Reset* button - it will resets iptables settings.
 
 If you **already** have nat routing, app will inserts nat data to address and port fields and indicates about it in icon and notification way.
+
+**Note:** For Burp Suite use Invisible option in Proxy listener options:
+![1](https://raw.githubusercontent.com/JohnJacket/proxyinterceptor/master/invisible.png)
